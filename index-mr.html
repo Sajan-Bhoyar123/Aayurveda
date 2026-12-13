@@ -583,6 +583,17 @@
                         </div>
 
                         <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                            <div class="w-10 h-10 rounded-lg bg-umed-green text-white flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-slate-500 font-bold">ईमेल संपर्क</p>
+                                <a href="mailto:drranjanakadam@gmail.com" class="text-base font-bold text-umed-navy hover:text-umed-green transition-colors break-all">drranjanakadam@gmail.com</a>
+                                <p class="text-xs text-slate-500 mt-0.5">२ ते ४ तासांत प्रतिसाद</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200">
                             <div class="w-10 h-10 rounded-lg bg-umed-navy text-white flex items-center justify-center shrink-0">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                             </div>
@@ -604,25 +615,28 @@
                             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                                 <div>
                                     <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">पूर्ण नाव *</label>
-                                    <input type="text" placeholder="तुमचे नाव" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-umed-red focus:ring-2 focus:ring-umed-red/20 focus:outline-none transition-all">
+                                    <input type="text" id="fullname-mr" placeholder="तुमचे नाव" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-umed-red focus:ring-2 focus:ring-umed-red/20 focus:outline-none transition-all">
                                 </div>
                                 <div>
                                     <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">फोन नंबर *</label>
-                                    <input type="tel" placeholder="080800 53311" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-umed-red focus:ring-2 focus:ring-umed-red/20 focus:outline-none transition-all">
+                                    <input type="tel" id="phone-mr" placeholder="080800 53311" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-umed-red focus:ring-2 focus:ring-umed-red/20 focus:outline-none transition-all">
                                 </div>
                             </div>
 
                             <div>
                                 <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">संदेश किंवा रुग्णाची माहिती</label>
-                                <textarea rows="4" placeholder="रुग्णाचे वय, आजार आणि आवश्यक सेवेबद्दल लिहा..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-umed-red focus:ring-2 focus:ring-umed-red/20 focus:outline-none transition-all resize-none"></textarea>
+                                <textarea id="message-mr" rows="4" placeholder="रुग्णाचे वय, आजार आणि आवश्यक सेवेबद्दल लिहा..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 focus:bg-white focus:border-umed-red focus:ring-2 focus:ring-umed-red/20 focus:outline-none transition-all resize-none"></textarea>
                             </div>
 
                             <button type="submit" class="w-full bg-umed-red hover:bg-umed-red-dark text-white font-bold py-4 px-6 rounded-xl transition duration-200 shadow-md text-base">
                                 विनंती पाठवा
                             </button>
 
-                            <div id="form-feedback-mr" class="hidden text-center text-sm font-semibold text-umed-green-dark bg-umed-green-light p-3.5 rounded-xl border border-umed-green/30">
-                                धन्यवाद! तुमची विनंती प्राप्त झाली आहे. आमची टीम लवकरच आपल्याशी संपर्क साधेल.
+                            <div id="form-feedback-mr" class="hidden text-center text-sm font-semibold text-umed-green-dark bg-umed-green-light p-4 rounded-xl border border-umed-green/30 space-y-2">
+                                <p>धन्यवाद! तुमची विनंती WhatsApp (+91 80800 53311) वर पाठवण्यासाठी तयार आहे.</p>
+                                <a id="whatsapp-fallback-link-mr" href="https://wa.me/918080053311" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-umed-green-dark hover:bg-umed-navy text-white text-xs font-bold transition-colors">
+                                    <span>WhatsApp वर उघडा (80800 53311)</span>
+                                </a>
                             </div>
                         </form>
                     </div>
@@ -639,6 +653,7 @@
                 <div class="text-xs text-slate-300">
                     <p>ओम प्रतिष्ठान चॅरिटेबल ट्रस्टचा मानवतावादी आरोग्य प्रकल्प &bull; पुणे</p>
                     <p class="font-bold text-white mt-1">२४ तास हेल्पलाईन: 080800 53311</p>
+                    <p class="mt-1">ईमेल: <a href="mailto:drranjanakadam@gmail.com" class="text-white font-bold hover:text-umed-gold transition-colors">drranjanakadam@gmail.com</a></p>
                 </div>
             </div>
             <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
@@ -692,14 +707,33 @@
 
             const contactForm = document.getElementById('contact-form-mr');
             const formFeedback = document.getElementById('form-feedback-mr');
+            const whatsappFallbackLinkMr = document.getElementById('whatsapp-fallback-link-mr');
             if (contactForm && formFeedback) {
                 contactForm.addEventListener('submit', (e) => {
                     e.preventDefault();
+                    const fullname = (document.getElementById('fullname-mr')?.value || '').trim();
+                    const phone = (document.getElementById('phone-mr')?.value || '').trim();
+                    const details = (document.getElementById('message-mr')?.value || '').trim();
+
+                    const whatsappText = [
+                        'नमस्कार उमेद केअर सेंटर, मला चौकशी (Enquiry) करायची आहे:',
+                        '',
+                        `*नाव:* ${fullname}`,
+                        `*फोन नंबर:* ${phone}`,
+                        `*माहिती / संदेश:* ${details || 'नमूद नाही'}`
+                    ].join('\n');
+
+                    const whatsappUrl = `https://wa.me/918080053311?text=${encodeURIComponent(whatsappText)}`;
+                    if (whatsappFallbackLinkMr) {
+                        whatsappFallbackLinkMr.href = whatsappUrl;
+                    }
+
+                    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
                     formFeedback.classList.remove('hidden');
                     contactForm.reset();
                     setTimeout(() => {
                         formFeedback.classList.add('hidden');
-                    }, 6000);
+                    }, 10000);
                 });
             }
         });
